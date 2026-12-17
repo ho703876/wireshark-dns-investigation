@@ -58,9 +58,9 @@ Key Concepts Learned
 - Basic network traffic investigation
 
 ## Project Files
-dns_investigation.pcapng-original wireshark packet capture.
+'dns_investigation.pcapng'-original wireshark packet capture.
 
-wireshark_dns_investigation_report_updated.pdf-updated DNS investigation report
+'wireshark_dns_investigation_report_updated.pdf'-updated DNS investigation report
 
 ### Additional DNS Finding – Packet 115
 
