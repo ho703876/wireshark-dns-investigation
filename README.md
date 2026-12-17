@@ -60,7 +60,6 @@ Key Concepts Learned
 ## Project Files
 - `dns_investigation.pcapng` – Original Wireshark packet capture.
 - `Wireshark_DNS_Investigation_Report_Updated.pdf` – Updated DNS investigation report.
--
 
 ### Additional DNS Finding – Packet 115
 
