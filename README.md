@@ -58,10 +58,9 @@ Key Concepts Learned
 - Basic network traffic investigation
 
 Project Files
+dns_investigation.pcapng-original wireshark packet capture.
+wireshark_dns_investigation_report_updated.pdf-updated DNS investigation report
 
-- "captures/" – Original Wireshark packet capture.
-- "reports/" – DNS investigation report.
-- 
 ### Additional DNS Finding – Packet 115
 
 - Domain: mobile.events.data.microsoft.com
