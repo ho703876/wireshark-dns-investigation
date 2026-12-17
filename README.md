@@ -61,6 +61,19 @@ Project Files
 
 - "captures/" – Original Wireshark packet capture.
 - "reports/" – DNS investigation report.
+- 
+### Additional DNS Finding – Packet 115
+
+- Domain: mobile.events.data.microsoft.com
+- DNS response: Successful
+- Answer records: 3
+- CNAME records: 2
+- A record: 1
+- Final IPv4 address: 13.89.179.15
+- Response time: 25.2549 ms
+
+The DNS response successfully resolved the domain through
+two CNAME records followed by an A record.
 
 Conclusion
 
